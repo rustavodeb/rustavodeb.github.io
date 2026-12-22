@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cg官网_数字创意作品与项目_视觉设计学习平台</title>
+<meta name="description" content="cg官网是数字创意内容平台，聚合数字绘画、动画短片、三维视觉与设计作品，提供创作资讯、学习路径和优秀案例解析，帮助创作者快速提升视觉表达能力。">
+<meta name="keywords" content="cg官网,数字创意,视觉设计,数字绘画,动画短片,三维视觉">
+<meta name="author" content="cg官网">
+<link rel="canonical" href="https://www.cg-official.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="cg官网_数字创意作品与项目_视觉设计学习平台">
+<meta property="og:description" content="cg官网聚合数字绘画、动画短片、三维视觉与设计作品，提供创作资讯与学习路径。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --primary:#2f5bd3;
+  --primary-dark:#1f3fa0;
+  --primary-soft:#e8eeff;
+  --accent:#f2733f;
+  --accent-soft:#fff1e9;
+  --ink:#1a2340;
+  --ink-2:#4c5878;
+  --ink-3:#7b86a3;
+  --line:#dce3f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(34,55,120,.10);
+  --shadow-hover:0 16px 40px rgba(34,55,120,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--primary-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--primary);color:#fff;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--primary);}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#6f8ef0 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,91,211,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-3);letter-spacing:2px;}
+.nav-toggle{
+  display:none;background:var(--primary-soft);color:var(--primary-dark);
+  border:1px solid var(--line);border-radius:10px;padding:8px 12px;
+  font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:9px 14px;border-radius:10px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+}
+.main-nav a:hover,.main-nav a:focus{
+  background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;
+}
+.nav-cta{
+  background:var(--primary)!important;color:#fff!important;
+  padding:9px 18px!important;box-shadow:0 6px 16px rgba(47,91,211,.28);
+}
+.nav-cta:hover{background:var(--primary-dark)!important;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 82% -10%,rgba(242,115,63,.20),transparent 60%),
+    linear-gradient(160deg,#eef2ff 0%,#f7f9ff 48%,#e9f1ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+  background:radial-gradient(closest-side,rgba(47,91,211,.14),transparent);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);
+  align-items:center;padding:clamp(40px,6vw,80px) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:.82rem;font-weight:700;color:var(--primary-dark);
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;font-style:normal;}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;
+  margin:18px 0 14px;letter-spacing:-.5px;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.09rem);color:var(--ink-2);margin:0 0 26px;max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 24px rgba(47,91,211,.30);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);color:#fff;text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,38px);border-top:1px dashed var(--line);padding-top:20px;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.3;}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(30,50,110,.22);border:1px solid rgba(255,255,255,.7);
+  background:#dfe6fb;transform:rotate(.6deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  background:rgba(20,30,60,.72);color:#fff;font-size:.82rem;
+  padding:9px 13px;border-radius:10px;backdrop-filter:blur(6px);line-height:1.5;
+}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(46px,7vw,84px) 0;}
+.section-head{max-width:70ch;margin-bottom:clamp(24px,4vw,40px);}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin:0 0 8px;
+}
+.section-head h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 12px;line-height:1.32;}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,#f2f5fd 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- intro strip ---------- */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;}
+.intro-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.intro-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d5f7;}
+.intro-card .ic{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:1.2rem;font-weight:800;margin-bottom:14px;
+}
+.intro-card h3{font-size:1.06rem;margin:0 0 8px;}
+.intro-card p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  margin-bottom:26px;
+}
+.chips{display:flex;flex-wrap:wrap;gap:10px;}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:8px 18px;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(47,91,211,.25);}
+.search-box{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 12px;min-width:min(300px,100%);}
+.search-box input{
+  flex:1;border:0;outline:0;font-size:.95rem;padding:8px 4px;background:transparent;
+  color:var(--ink);font-family:inherit;min-width:0;
+}
+.search-box button{
+  border:0;background:var(--primary-soft);color:var(--primary-dark);
+  border-radius:8px;padding:7px 12px;font-weight:700;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary);color:#fff;}
+.result-count{font-size:.9rem;color:var(--ink-3);margin:0 0 16px;min-height:1.5em;}
+
+/* ---------- work grid ---------- */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  box-shadow:var(--shadow);
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d5f7;}
+.work-thumb{position:relative;overflow:hidden;background:#e5ebfa;}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.work-card:hover .work-thumb img{transform:scale(1.06);}
+.work-tag{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);
+  color:var(--primary-dark);font-size:.76rem;font-weight:800;padding:5px 11px;border-radius:999px;
+  border:1px solid rgba(47,91,211,.18);
+}
+.work-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+.work-body h3{font-size:1.05rem;margin:0 0 8px;line-height:1.45;}
+.work-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 14px;flex:1;}
+.work-meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--ink-3);margin-bottom:14px;}
+.work-meta .dot{width:4px;height:4px;border-radius:50%;background:var(--ink-3);}
+.work-actions{display:flex;gap:8px;align-items:center;border-top:1px dashed var(--line);padding-top:12px;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--bg);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:10px;padding:7px 12px;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.act-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft);}
+.act-btn.liked{background:var(--accent-soft);border-color:#f7c3a8;color:#c1441a;}
+.act-btn.saved{background:var(--primary-soft);border-color:#b9c9f5;color:var(--primary-dark);}
+.act-btn.copy{margin-left:auto;}
+.empty-state{
+  display:none;grid-column:1/-1;text-align:center;padding:48px 20px;
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);
+}
+
+/* ---------- journal / timeline ---------- */
+.journal-list{display:grid;gap:18px;}
+.journal-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:start;
+  transition:transform .2s,box-shadow .2s;
+}
+.journal-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.date-block{
+  background:linear-gradient(135deg,var(--primary-soft),#f4f7ff);
+  border-radius:12px;padding:12px;text-align:center;border:1px solid var(--line);
+}
+.date-block strong{display:block;font-size:1.4rem;color:var(--primary-dark);line-height:1.2;}
+.date-block span{font-size:.78rem;color:var(--ink-3);}
+.journal-item h3{margin:0 0 8px;font-size:1.1rem;}
+.journal-item p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.journal-item .tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;}
+.journal-item .tags span{
+  font-size:.76rem;font-weight:700;color:var(--primary-dark);
+  background:var(--primary-soft);padding:4px 10px;border-radius:999px;
+}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px;position:relative;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-5px);border-color:#c7d5f7;box-shadow:var(--shadow-hover);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.9rem;font-weight:800;color:var(--primary);opacity:.28;
+  display:block;line-height:1;margin-bottom:10px;letter-spacing:-1px;
+}
+.step h3{font-size:1.05rem;margin:0 0 8px;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:12px;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q:hover{background:var(--primary-soft);}
+.faq-q .sign{flex:0 0 auto;color:var(--primary);font-size:1.25rem;line-height:1;transition:transform .22s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 22px;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:20px;}
+
+/* ---------- subscribe ---------- */
+.subscribe{
+  background:linear-gradient(135deg,var(--primary) 0%,#3d6ee0 50%,#4b7cf0 100%);
+  border-radius:22px;padding:clamp(28px,5vw,52px);color:#fff;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,44px);align-items:center;
+  box-shadow:0 22px 50px rgba(35,66,160,.30);
+}
+.subscribe h2{margin:0 0 12px;font-size:clamp(1.35rem,2.6vw,1.85rem);color:#fff;}
+.subscribe p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem;}
+.sub-form{display:flex;flex-direction:column;gap:12px;}
+.sub-form input{
+  border:0;border-radius:12px;padding:14px 16px;font-size:.95rem;
+  font-family:inherit;color:var(--ink);background:rgba(255,255,255,.96);
+}
+.sub-form button{
+  border:0;border-radius:12px;padding:14px 18px;font-weight:800;font-size:.98rem;
+  background:var(--accent);color:#fff;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.sub-form button:hover{background:#e2602c;transform:translateY(-2px);}
+.form-msg{font-size:.86rem;color:#fff;min-height:1.4em;font-weight:600;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#141d38;color:#c4ceea;padding:clamp(36px,6vw,60px) 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,4vw,40px);}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 14px;}
+.site-footer p{font-size:.9rem;margin:0 0 12px;color:#9fb0d6;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;}
+.site-footer a{color:#c4ceea;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:12px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:.82rem;color:#8296c2;
+}
+
+/* ---------- toast & back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);
+  background:#1a2340;color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 34px rgba(16,26,56,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  max-width:calc(100vw - 32px);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(47,91,211,.34);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--primary-dark);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;}
+  .hero-figure{transform:none;max-width:680px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(30,50,110,.14);
+    padding:12px clamp(16px,4vw,32px) 18px;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:4px;}
+  .main-nav a{padding:12px 14px;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .logo small{display:none;}
+  .journal-item{grid-template-columns:1fr;gap:14px;}
+  .date-block{display:flex;align-items:center;gap:10px;text-align:left;justify-content:flex-start;}
+  .date-block strong{font-size:1.05rem;}
+  .work-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:20px;}
+}
+@media (max-width:480px){
+  body{font-size:15.5px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .filter-bar{gap:12px;}
+  .search-box{width:100%;}
+  .subscribe{border-radius:16px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="cg官网首页">
+      <span class="logo-mark" aria-hidden="true">CG</span>
+      <span>cg官网<small>CREATIVE GALLERY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#journal">创作资讯</a></li>
+        <li><a href="#paths">学习路径</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> 2026 年度创作内容持续更新中</span>
+        <h1 id="heroTitle">cg官网：让每个视觉创作者都拥有<span>可展示的舞台</span></h1>
+        <p class="lead">cg官网是面向数字创意从业者与学习者的内容平台。我们围绕数字绘画、场景概念、动画短片和三维视觉，持续整理作品解析、创作方法与行业资讯，帮助你把灵感变成可交付、可被看见的完整作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#paths">查看学习路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286</strong><span>收录创作案例</span></div>
+          <div><strong>136</strong><span>持续更新的创作者</span></div>
+          <div><strong>42</strong><span>个主题创作专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=70" width="900" height="675" loading="eager" alt="cg官网精选数字创意作品，展示数字绘画与场景概念设计的工作场景">
+        <figcaption>本期专题《光与体积》：从数字绘画铺色到场景光影统一的完整流程拆解。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About The Platform</p>
+        <h2 id="aboutTitle">一个专注数字创意内容整理与分享的平台</h2>
+        <p>我们把零散的教程、案例和行业观察重新组织成可检索、可追溯的知识结构。无论你是刚接触板绘的学生，还是正在打磨作品集的职业创作者，都能在这里找到方向明确的内容。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="ic" aria-hidden="true">作</div>
+          <h3>作品收录与解析</h3>
+          <p>cg官网按主题分类收录数字绘画、场景概念与三维视觉作品，并为每件案例补充构图逻辑、色彩层次和制作流程说明，方便对照学习。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ic" aria-hidden="true">法</div>
+          <h3>方法论沉淀</h3>
+          <p>把创作经验拆解成可复用的步骤：从草稿阶段的形状安排，到中期铺色与后期统一，让方法能真正被复现，而不是停留在印象层面。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ic" aria-hidden="true">讯</div>
+          <h3>行业资讯追踪</h3>
+          <p>持续关注数字创意领域的项目动态、展览活动与工具更新，把信息整理成与创作决策相关的内容，减少无效阅读。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ic" aria-hidden="true">路</div>
+          <h3>成长路径规划</h3>
+          <p>针对不同起点设计阶段性练习建议，明确每个阶段该练什么、练到什么程度，帮助创作者保持节奏，避免盲目堆量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Selected Works</p>
+        <h2 id="worksTitle">精选创作案例：可检索的数字创意作品库</h2>
+        <p>使用标签筛选或关键词搜索，快速找到与你当前练习目标相近的作品。每张卡片都标注了主题类型与内容看点，支持点赞、收藏与链接复制。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true" type="button">全部作品</button>
+          <button class="chip" data-filter="数字绘画" aria-pressed="false" type="button">数字绘画</button>
+          <button class="chip" data-filter="场景概念" aria-pressed="false" type="button">场景概念</button>
+          <button class="chip" data-filter="三维视觉" aria-pressed="false" type="button">三维视觉</button>
+          <button class="chip" data-filter="动画短片" aria-pressed="false" type="button">动画短片</button>
+        </div>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索作品、技法或主题…" autocomplete="off">
+          <button type="button" id="searchClear">清空</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+
+      <div class="work-grid" id="workGrid">
+
+        <article class="work-card" data-cat="数字绘画" data-keywords="数字绘画 光影 色彩 人物 厚涂">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="数字绘画作品：人物厚涂练习中的光影与色彩层次表现">
+            <span class="work-tag">数字绘画</span>
+          </div>
+          <div class="work-body">
+            <h3>厚涂人物：用三层明度搭建体积</h3>
+            <p>从大块面起形到局部刻画，案例完整展示了厚涂人物如何在三个阶段控制明度关系，避免画面发灰。</p>
+            <div class="work-meta"><span>林知远</span><span class="dot" aria-hidden="true"></span><span>阅读约 6 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="184" aria-label="点赞这篇作品解析">♡ <span>184</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="场景概念" data-keywords="场景概念 建筑 透视 环境 氛围">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="场景概念设计作品：雾气山中建筑群的透视与环境氛围">
+            <span class="work-tag">场景概念</span>
+          </div>
+          <div class="work-body">
+            <h3>山间建筑：雾气的三层空间安排</h3>
+            <p>如何用雾、遮挡和明度差把一张平铺的场景拉开层次，本篇给出了可直接套用的前景—中景—远景配比思路。</p>
+            <div class="work-meta"><span>苏云清</span><span class="dot" aria-hidden="true"></span><span>阅读约 8 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="271" aria-label="点赞这篇作品解析">♡ <span>271</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="三维视觉" data-keywords="三维视觉 建模 材质 灯光 渲染">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="三维视觉作品：几何体建模、材质与灯光渲染成果展示">
+            <span class="work-tag">三维视觉</span>
+          </div>
+          <div class="work-body">
+            <h3>几何静物：极简场景的材质对比</h3>
+            <p>通过粗糙度与反射率的刻意对比，让简单模型也具备可信质感，附有灯光摆放与素模检查的要点清单。</p>
+            <div class="work-meta"><span>陈墨白</span><span class="dot" aria-hidden="true"></span><span>阅读约 7 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="132" aria-label="点赞这篇作品解析">♡ <span>132</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="动画短片" data-keywords="动画短片 分镜 节奏 关键帧 动态">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="动画短片作品：分镜节奏与关键帧动作设计的画面截图">
+            <span class="work-tag">动画短片</span>
+          </div>
+          <div class="work-body">
+            <h3>三十秒短片：先定节奏再定画面</h3>
+            <p>短片创作往往卡在节奏不清。案例从动画草稿开始，演示如何用关键帧分布控制情绪起伏。</p>
+            <div class="work-meta"><span>周岚</span><span class="dot" aria-hidden="true"></span><span>阅读约 9 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="96" aria-label="点赞这篇作品解析">♡ <span>96</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="数字绘画" data-keywords="数字绘画 线稿 剪影 造型 速写">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="数字绘画作品：线稿与剪影练习的造型结构图">
+            <span class="work-tag">数字绘画</span>
+          </div>
+          <div class="work-body">
+            <h3>剪影先行：让造型在缩略图阶段胜出</h3>
+            <p>把画面缩小到拇指大小再判断，是成本最低的构图检查方式。这里拆解了剪影识别的三个判断点。</p>
+            <div class="work-meta"><span>何亦然</span><span class="dot" aria-hidden="true"></span><span>阅读约 5 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="203" aria-label="点赞这篇作品解析">♡ <span>203</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="场景概念" data-keywords="场景概念 城市 夜景 霓虹 氛围">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" width="700" height="438" loading="lazy" alt="场景概念设计作品：城市夜景中的霓虹灯与街道氛围">
+            <span class="work-tag">场景概念</span>
+          </div>
+          <div class="work-body">
+            <h3>夜街霓虹：冷色底调上的一处暖光源</h3>
+            <p>夜景最容易画成一团蓝。案例演示如何只保留一处暖色高亮，让整条街道的视觉重心立刻清晰。</p>
+            <div class="work-meta"><span>苏云清</span><span class="dot" aria-hidden="true"></span><span>阅读约 6 分钟</span></div>
+            <div class="work-actions">
+              <button class="act-btn like" type="button" data-likes="158" aria-label="点赞这篇作品解析">♡ <span>158</span></button>
+              <button class="act-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="emptyState">
+          <p><strong>没有匹配的作品。</strong></p>
+          <p>试试更换关键词，或点击“全部作品”重置筛选条件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作资讯 -->
+  <section id="journal" class="alt-bg" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Creative Journal</p>
+        <h2 id="journalTitle">创作资讯与观察：数字创意领域近期动态</h2>
+        <p>cg官网每月整理一批与创作实践相关的动态与话题，内容覆盖工具变化、主题趋势和创作者经验分享。</p>
+      </div>
+      <div class="journal-list">
+        <article class="journal-item">
+          <div class="date-block"><strong>12</strong><span>2026 年 3 月</span></div>
+          <div>
+            <h3>主题创作季启动：以“城市切片”为题的场景练习</h3>
+            <p>本季专题聚焦城市空间中的小型场景，鼓励参与者从日常街角取材。评审关注的是空间关系的清晰度与叙事克制感，而非画面复杂度。参与者可在作品卡片中使用“画面说明”补充草图与最终稿之间的变化逻辑，这类过程记录往往比成图更能体现创作判断。</p>
+            <div class="tags"><span>场景概念</span><span>主题创作</span></div>
+          </div>
+        </article>
+        <article class="journal-item">
+          <div class="date-block"><strong>26</strong><span>2026 年 2 月</span></div>
+          <div>
+            <h3>数字绘画工作流观察：素材管理正在成为新的基本功</h3>
+            <p>随着作品数量增长，如何命名、分层和归档开始影响创作效率。多位受访创作者提到，用统一的图层命名规则和版本号，可以让返工时的定位成本明显下降。对长期产出的人来说，整理习惯往往比软件技巧更难被替代。</p>
+            <div class="tags"><span>数字绘画</span><span>工作流</span></div>
+          </div>
+        </article>
+        <article class="journal-item">
+          <div class="date-block"><strong>09</strong><span>2026 年 1 月</span></div>
+          <div>
+            <h3>三维视觉与小场景：小体量项目如何保持质量</h3>
+            <p>在时间预算有限的条件下，缩小场景范围、集中打磨少数关键道具，通常比铺开大量模型更有效。观察者普遍认为，材质对比与灯光主次是决定小场景观感的核心变量，模型面数的影响反而排在其后。</p>
+            <div class="tags"><span>三维视觉</span><span>灯光</span></div>
+          </div>
+        </article>
+        <article class="journal-item">
+          <div class="date-block"><strong>21</strong><span>2025 年 12 月</span></div>
+          <div>
+            <h3>短片节奏复盘：为什么“动得太满”会削弱情绪</h3>
+            <p>一组短片作品的对照分析显示，在动作密集的段落前插入短暂的静止，能显著强化后续动作的力度。节奏的本质是让观众的注意力有落点，而不是让画面始终处于高能量状态。</p>
+            <div class="tags"><span>动画短片</span><span>节奏</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学习路径 -->
+  <section id="paths" aria-labelledby="pathsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Learning Path</p>
+        <h2 id="pathsTitle">四步走：从基础练习到完整作品集</h2>
+        <p>不必从一开始就追求完稿。按下面的顺序推进，每个阶段都能产出可以复用的东西。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>建立观察习惯</h3>
+          <p>每天用十分钟做小幅速写或色块练习，重点不在完成度，而在于把观察结果落成具体形状。这个阶段积累的判断力会在后续创作中反复被调用。</p>
+        </article>
+        <article class="step">
+          <h3>练熟一种工作流</h3>
+          <p>选定一条从草稿到成稿的固定流程，反复执行到不需要思考步骤。流程稳定之后，注意力才能腾出来处理画面本身的判断问题。</p>
+        </article>
+        <article class="step">
+          <h3>完成完整项目</h3>
+          <p>挑一个能在两到三周内完成的题目，从设定、草图、中期到后期全部走完。完整项目的价值在于暴露流程中真正的瓶颈，这是碎片练习做不到的。</p>
+        </article>
+        <article class="step">
+          <h3>整理并复盘作品集</h3>
+          <p>把作品按主题和阶段分类，为每件作品写清创作目标与调整过程。作品集不是堆放成图，而是说明你如何解决问题的一份记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于内容收录、学习建议与使用方式的高频问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">cg官网收录什么样的创作内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要收录数字绘画、场景概念、三维视觉和动画短片四类内容的作品解析与过程记录。我们更看重案例是否讲清了判断依据，而不是画面最终的精美程度，因此带有草图、对比图和调整说明的内容会优先展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础应该从哪里开始练习？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先从大量小幅速写和临摹色块入手，把注意力放在观察与概括能力上。等到能稳定画出结构清楚的小图，再进入完整的项目流程。跳过基础直接做成品，往往会在中途反复卡住。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品解析中的方法可以直接套用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>步骤可以直接参照，但具体数值需要按题材调整。例如明度比例、光源数量、画面留白多少，都应当服从你当前要表达的内容。把方法当作检查清单而非固定模板，效果会更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把作品集整理得更有说服力？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>为每件作品配上简短说明：目标是什么、遇到什么困难、如何调整。有过程叙述的作品集，比只有成图的版本更容易被理解，也更能体现你的判断能力与稳定性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会被保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器本地，刷新后仍然保留，方便你标记想回看的案例。清空浏览器数据后状态会重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅 cg官网 每周更新</h2>
+          <p>每周一封邮件，包含当周新增的精选案例、方法拆解与行业观察，不发送与创作无关的内容，可随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button type="submit">免费订阅</button>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">CG</span> cg官网</div>
+        <p>专注数字创意内容整理与分享，把零散的创作经验沉淀为可检索的知识结构，陪伴创作者稳定产出完整作品。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#journal">创作资讯</a></li>
+          <li><a href="#paths">学习路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作主题</h3>
+        <ul>
+          <li><a href="#works">数字绘画</a></li>
+          <li><a href="#works">场景概念</a></li>
+          <li><a href="#works">三维视觉</a></li>
+          <li><a href="#works">动画短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#faq">使用说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 cg官网 · 数字创意内容平台</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.cg-official.example/#website",
+      "url": "https://www.cg-official.example/",
+      "name": "cg官网",
+      "description": "cg官网是数字创意内容平台，聚合数字绘画、动画短片、三维视觉与设计作品，提供创作资讯、学习路径和优秀案例解析。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.cg-official.example/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cg-official.example/#org",
+      "name": "cg官网",
+      "url": "https://www.cg-official.example/",
+      "description": "cg官网专注于数字创意作品解析、创作方法与行业资讯整理。",
+      "foundingDate": "2019",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* --- 移动端导航折叠 --- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* --- 标签筛选 + 搜索过滤 --- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchClear = document.getElementById('searchClear');
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchQ = (q === '' || kw.toLowerCase().indexOf(q) !== -1);
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    resultCount.textContent = '当前显示 ' + visible + ' 件作品' +
+      (currentFilter === 'all' ? '' : '（标签：' + currentFilter + '）') +
+      (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  applyFilter();
+
+  /* --- 点赞 / 收藏 / 复制 --- */
+  cards.forEach(function(card, idx){
+    var likeBtn = card.querySelector('.like');
+    var likeNum = likeBtn.querySelector('span');
+    var baseLikes = parseInt(likeBtn.getAttribute('data-likes'), 10);
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.classList.toggle('liked', liked);
+      likeNum.textContent = liked ? baseLikes + 1 : baseLikes;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+
+    var saveBtn = card.querySelector('.save');
+    var saved = false;
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，刷新后仍会保留' : '已取消收藏');
+    });
+
+    var copyBtn = card.querySelector('.copy');
+    copyBtn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + '#work-' + (idx + 1);
+      var done = function(){ toast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          fallbackCopy(link, done);
+        });
+      } else {
+        fallbackCopy(link, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* --- FAQ 折叠 --- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* --- 订阅表单 --- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期更新将发送至 ' + val;
+    toast('订阅成功，感谢关注 cg官网');
+    subEmail.value = '';
+  });
+
+  /* --- 回到顶部 --- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
